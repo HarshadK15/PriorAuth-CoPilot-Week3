@@ -1,0 +1,19 @@
+{
+  "case_id": "review-bariatric-ready",
+  "synthetic": true,
+  "service": "Bariatric surgery",
+  "notes": [
+    {
+      "note_id": "note-1",
+      "text": "Program records verify adherence across 14 sessions on separate dates."
+    },
+    {
+      "note_id": "note-2",
+      "text": "The final program session occurred within two years before the planned surgery."
+    },
+    {
+      "note_id": "note-3",
+      "text": "The program record documents nutrition, physical activity, and behavior change."
+    }
+  ]
+}

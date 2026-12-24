@@ -1,0 +1,45 @@
+{
+  "policy_id": "AETNA-0157",
+  "review_marker": "2026-07-21",
+  "preset_id": "program",
+  "source_section": "program",
+  "additional_sources": [
+    {
+      "preset_id": "program-components",
+      "source_section": "program-components"
+    }
+  ],
+  "scope": "Primary bariatric surgery · Preparatory program documentation",
+  "criteria": [
+    {
+      "id": "BARIATRIC-SESSIONS",
+      "title": "Program adherence and at least 12 sessions on separate dates",
+      "positive": "^Program records verify adherence across (?P<value>[0-9]+) sessions on separate dates\\.$",
+      "negative": "^Program records show that adherence was not met\\.$",
+      "gap": "Verify documented participation and adherence, and confirm at least 12 separate session dates.",
+      "source_section": "program",
+      "minimum": 12
+    },
+    {
+      "id": "BARIATRIC-TIMING",
+      "title": "Final program session within two years before surgery",
+      "positive": "^The final program session occurred within two years before the planned surgery\\.$",
+      "negative": "^The final program session occurred more than two years before the planned surgery\\.$",
+      "gap": "Look for records that place the final program session within the two-year window.",
+      "source_section": "program"
+    },
+    {
+      "id": "BARIATRIC-COMPONENTS",
+      "title": "Nutrition, physical activity, and behavior change",
+      "positive": "^The program record documents nutrition, physical activity, and behavior change\\.$",
+      "negative": "^The program record confirms that behavior change was not included\\.$",
+      "gap": "Check the program records for all three components, including behavior change.",
+      "source_section": "program-components"
+    }
+  ],
+  "cases": {
+    "review-bariatric-ready": "Complete chart",
+    "review-bariatric-missing-components": "Program components incomplete",
+    "review-bariatric-short-program": "Ten sessions documented"
+  }
+}

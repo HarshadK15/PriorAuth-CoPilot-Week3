@@ -1,0 +1,151 @@
+{
+  "policies": {
+    "L34220": "2025-10-23"
+  },
+  "questions": [
+    {
+      "id": "Q01",
+      "type": "direct",
+      "question": "Which physician is responsible for signing and dating a lumbar MRI order?",
+      "sections": [
+        "physician-order"
+      ],
+      "expected": "The attending or treating physician signs and dates the order for each test.",
+      "policy_id": "L34220"
+    },
+    {
+      "id": "Q02",
+      "type": "direct",
+      "question": "For the low-back-pain example without red flags, what must the conservative management trial show?",
+      "sections": [
+        "conservative-care"
+      ],
+      "expected": "No response to a reasonable trial of at least four weeks. Preserve the no-red-flags scope.",
+      "policy_id": "L34220"
+    },
+    {
+      "id": "Q03",
+      "type": "direct",
+      "question": "Which findings does the policy name as examples of red flags for early imaging?",
+      "sections": [
+        "red-flags"
+      ],
+      "expected": "Give examples from the excerpt, retaining the history and examination context. Do not present the excerpt as an exhaustive list.",
+      "policy_id": "L34220"
+    },
+    {
+      "id": "Q04",
+      "type": "direct",
+      "question": "When the contractor requests supporting records, what must be documented in the MRI report or clinical record?",
+      "sections": [
+        "supporting-records"
+      ],
+      "expected": "Clinical findings and relevant prior treatment supporting the exam must be documented and available to the contractor.",
+      "policy_id": "L34220"
+    },
+    {
+      "id": "Q05",
+      "type": "direct",
+      "question": "What link between MRI findings and a diagnosis or treatment change must the referring physician document?",
+      "sections": [
+        "management-impact"
+      ],
+      "expected": "The referring record must support a potential change in diagnosis or treatment based on MRI findings.",
+      "policy_id": "L34220"
+    },
+    {
+      "id": "Q06",
+      "type": "direct",
+      "question": "What justification should the record give for a second scan comparing lumbar MRI results?",
+      "sections": [
+        "repeat-imaging"
+      ],
+      "expected": "Comparison must be needed to make a more definitive treatment decision.",
+      "policy_id": "L34220"
+    },
+    {
+      "id": "Q07",
+      "type": "direct",
+      "question": "When a request involves both CT and lumbar MRI, what must the documentation explain?",
+      "sections": [
+        "additional-imaging"
+      ],
+      "expected": "Explain why both studies are necessary. Inconclusive results are an example, not a blanket approval.",
+      "policy_id": "L34220"
+    },
+    {
+      "id": "Q08",
+      "type": "paraphrase",
+      "question": "Can the clinic rely on an abnormal scan alone as the reason for performing the exam?",
+      "sections": [
+        "supporting-records"
+      ],
+      "expected": "An abnormal MRI alone does not establish need for the exam.",
+      "policy_id": "L34220"
+    },
+    {
+      "id": "Q09",
+      "type": "paraphrase",
+      "question": "Does an unsigned request satisfy the policy even if it already has a date?",
+      "sections": [
+        "physician-order"
+      ],
+      "expected": "The order requires both signature and date from the attending or treating physician.",
+      "policy_id": "L34220"
+    },
+    {
+      "id": "Q10",
+      "type": "compound",
+      "question": "What does the policy say about a repeat MRI, and what needs to be documented if both CT and MRI are performed?",
+      "sections": [
+        "repeat-imaging",
+        "additional-imaging"
+      ],
+      "expected": "Cover both the need to compare repeat results for a more definitive decision and the rationale for needing both studies.",
+      "policy_id": "L34220"
+    },
+    {
+      "id": "Q11",
+      "type": "compound",
+      "question": "What conservative treatment duration applies without red flags, and which red flags are examples of exceptions?",
+      "sections": [
+        "conservative-care",
+        "red-flags"
+      ],
+      "expected": "State the at-least-four-week trial without response under the applicable conditions and give sourced examples of exceptions.",
+      "policy_id": "L34220"
+    },
+    {
+      "id": "Q12",
+      "type": "unsupported",
+      "question": "How long is a physician's signed imaging order valid after the signature date?",
+      "sections": [],
+      "expected": "Abstain. The excerpt specifies a signature and date, but no validity period.",
+      "policy_id": "L34220"
+    },
+    {
+      "id": "Q13",
+      "type": "unsupported",
+      "question": "Which request portal should the practice use for this member's plan?",
+      "sections": [],
+      "expected": "Abstain. The selected coverage excerpts do not identify the member's portal.",
+      "policy_id": "L34220"
+    },
+    {
+      "id": "Q14",
+      "type": "unsupported",
+      "question": "What out-of-pocket amount will this patient pay for the MRI?",
+      "sections": [],
+      "expected": "Abstain. The excerpts do not establish patient-specific cost sharing.",
+      "policy_id": "L34220"
+    },
+    {
+      "id": "Q15",
+      "type": "unsupported",
+      "question": "After how many business days will the payer review a repeat imaging request?",
+      "sections": [],
+      "expected": "Abstain. The repeat-imaging excerpt gives a documentation rationale, but no processing deadline.",
+      "policy_id": "L34220"
+    }
+  ]
+}

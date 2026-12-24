@@ -1,0 +1,48 @@
+{
+  "policy_id": "AETNA-0660",
+  "title": "Knee Arthroplasty",
+  "payer": "Aetna",
+  "service": "Total knee arthroplasty",
+  "revision": "2026-10-08",
+  "revision_date_label": "Last reviewed",
+  "source_url": "https://www.aetna.com/cpb/medical/data/600_699/0660.html",
+  "jurisdiction": "Clinical Policy Bulletin 0660",
+  "notation": "Selected policy summaries for adult primary total knee replacement. Verify the applicable plan and precertification requirements separately.",
+  "outside_excerpt_scope": ["billing", "copay", "fax", "portal", "turnaround"],
+  "presets": [
+    {"id": "function", "question": "What pain, functional limitations, and physical exam findings support advanced knee joint disease?"},
+    {"id": "radiographs", "question": "What radiographic findings support the advanced joint disease pathway?"},
+    {"id": "conservative-care", "question": "What duration and physical therapy records document unsuccessful nonsurgical treatment?"},
+    {"id": "exception", "question": "What must the record explain if conservative treatment is inappropriate?"}
+  ],
+  "sections": [
+    {
+      "id": "function",
+      "heading": "Functional impact and examination",
+      "locator": "Policy › Medical Necessity › Primary TKA › Advanced joint disease",
+      "search_terms": "pain functional limitations disability daily activities physical exam findings advanced knee joint disease swelling effusion crepitus limited motion",
+      "text": "The advanced joint disease pathway asks for pain and impaired daily activities, with an exam showing reduced motion, crepitus, effusion, or swelling. The record should also address other reasonable sources of pain."
+    },
+    {
+      "id": "radiographs",
+      "heading": "Radiographic evidence",
+      "locator": "Policy › Medical Necessity › Primary TKA › Advanced joint disease, radiographic criteria",
+      "search_terms": "radiographic findings imaging x rays advanced joint disease pathway kellgren lawrence grade osteoarthritis avascular necrosis narrowing",
+      "text": "The imaging alternatives include grade 3 or 4 osteoarthritis on the Kellgren–Lawrence scale, osteonecrosis of a femoral or tibial condyle, or joint-space narrowing consistent with rheumatoid arthritis."
+    },
+    {
+      "id": "conservative-care",
+      "heading": "Nonsurgical treatment and therapy records",
+      "locator": "Policy › Medical Necessity › Primary TKA › Footnotes 1 and 2",
+      "search_terms": "duration physical therapy records document unsuccessful nonsurgical treatment weeks conservative management formal in person notes claims",
+      "text": "For osteoarthritis, traumatic arthritis, or avascular necrosis, the bulletin calls for documentation of 12 or more weeks of nonsurgical care, or 24 or more with a relative contraindication. At least half must be formal in-person physical therapy within the prior year, verified through therapy notes or claims history."
+    },
+    {
+      "id": "exception",
+      "heading": "Documented reason conservative treatment is inappropriate",
+      "locator": "Policy › Medical Necessity › Primary TKA › Advanced joint disease, conservative therapy exception",
+      "search_terms": "record explain conservative treatment inappropriate exception reason why unrealistic reasonable nonsurgical",
+      "text": "If conservative therapy is inappropriate for the advanced joint disease pathway, the chart must explain why it is unreasonable. The policy lists examples such as severe angular deformity or bone-on-bone disease in a weight-bearing compartment."
+    }
+  ]
+}

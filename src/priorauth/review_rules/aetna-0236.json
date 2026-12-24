@@ -1,0 +1,37 @@
+{
+  "policy_id": "AETNA-0236",
+  "review_marker": "2026-04-09",
+  "preset_id": "radiculopathy",
+  "source_section": "radiculopathy",
+  "scope": "Persistent pain with radiculopathy",
+  "criteria": [
+    {
+      "id": "RADICULAR-PAIN",
+      "title": "Persistent pain with radicular symptoms",
+      "positive": "^persistent (?:low )?back pain with (?P<distribution>[^.]+) radicular symptoms\\.$",
+      "negative": "^no persistent back pain or radicular symptoms are documented\\.$",
+      "gap": "Verify whether the chart describes persistent pain with radicular symptoms."
+    },
+    {
+      "id": "EXAM-FINDINGS",
+      "title": "Objective motor or reflex findings in the affected nerve root distribution",
+      "positive": "^exam shows an objective (?:motor|reflex) deficit in the (?P<distribution>[^.]+) distribution\\.$",
+      "match_distribution_from": "RADICULAR-PAIN",
+      "negative": "^exam shows no objective motor or reflex changes in the affected distribution\\.$",
+      "gap": "Look for a documented objective motor or reflex change in the affected nerve root distribution."
+    },
+    {
+      "id": "CONSERVATIVE-TRIAL",
+      "title": "At least six weeks of conservative treatment without improvement",
+      "positive": "^completed (?P<value>[0-9]+) weeks of conservative treatment without improvement\\.$",
+      "negative": "^symptoms improved after conservative treatment\\.$",
+      "minimum": 6,
+      "gap": "Verify the duration of conservative treatment and whether symptoms improved."
+    }
+  ],
+  "cases": {
+    "review-ready": "Complete chart",
+    "review-incomplete": "Incomplete chart",
+    "review-short-trial": "Short treatment history"
+  }
+}

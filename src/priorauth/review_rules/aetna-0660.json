@@ -1,0 +1,52 @@
+{
+  "policy_id": "AETNA-0660",
+  "review_marker": "2026-10-08",
+  "preset_id": "function",
+  "source_section": "function",
+  "additional_sources": [
+    {
+      "preset_id": "radiographs",
+      "source_section": "radiographs"
+    }
+  ],
+  "scope": "Knee osteoarthritis · Joint disease documentation",
+  "criteria": [
+    {
+      "id": "KNEE-FUNCTION",
+      "title": "Knee osteoarthritis pain interferes with daily activities",
+      "positive": "^Knee osteoarthritis pain limits [^.]+ during daily activities\\.$",
+      "negative": "^Knee pain does not interfere with daily activities\\.$",
+      "gap": "Look for chart documentation of which daily activities knee pain limits.",
+      "source_section": "function"
+    },
+    {
+      "id": "KNEE-EXAM",
+      "title": "Qualifying knee exam finding",
+      "positive": "^Knee exam documents (?:reduced range of motion(?: and crepitus)?|crepitus|effusion|swelling)\\.$",
+      "negative": "^Knee exam documents no limitation of motion, crepitus, effusion, or swelling\\.$",
+      "gap": "Look for restricted motion, crepitus, effusion, or swelling on the recorded exam.",
+      "source_section": "function"
+    },
+    {
+      "id": "KNEE-OTHER-PAIN",
+      "title": "Other reasonable sources of knee pain ruled out",
+      "positive": "^Other reasonable sources of knee pain were ruled out\\.$",
+      "negative": "^Other reasonable sources of knee pain have not been ruled out\\.$",
+      "gap": "Verify whether the chart addresses other reasonable sources of pain.",
+      "source_section": "function"
+    },
+    {
+      "id": "KNEE-XRAY",
+      "title": "Kellgren-Lawrence grade 3 or 4 osteoarthritis on radiographs",
+      "positive": "^Knee radiographs document Kellgren-Lawrence grade (?:3|4) osteoarthritis\\.$",
+      "negative": "^Knee radiographs document Kellgren-Lawrence grade (?:1|2) osteoarthritis\\.$",
+      "gap": "Verify whether the radiology report documents grade 3 or 4 osteoarthritis for this pathway.",
+      "source_section": "radiographs"
+    }
+  ],
+  "cases": {
+    "review-knee-ready": "Complete chart",
+    "review-knee-missing-grade": "Missing radiographic grade",
+    "review-knee-grade-two": "Grade 2 documented"
+  }
+}

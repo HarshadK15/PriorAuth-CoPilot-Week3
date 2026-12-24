@@ -1,0 +1,9 @@
+{
+  "case_id": "review-incomplete",
+  "synthetic": true,
+  "service": "Lumbar spine MRI",
+  "notes": [
+    {"note_id": "note-1", "text": "Persistent low back pain with right L5 radicular symptoms. Exam details are unavailable."},
+    {"note_id": "note-2", "text": "Conservative treatment is mentioned without a duration or outcome."}
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "case_id": "demo-0001",
+  "synthetic": true,
+  "service": "MRI lumbar spine without contrast",
+  "notes": [
+    {
+      "note_id": "note-01",
+      "text": "Follow-up visit. Low back pain radiating to the left leg for 8 weeks. Completed 6 weeks of physical therapy without meaningful improvement. Denies bowel or bladder dysfunction. Exam shows diminished left ankle reflex and positive straight leg raise on the left."
+    },
+    {
+      "note_id": "note-02",
+      "text": "Physical therapy discharge summary. Patient attended 12 sessions over 6 weeks focused on core stabilization. Pain scores unchanged at discharge. Recommend physician re-evaluation."
+    }
+  ]
+}

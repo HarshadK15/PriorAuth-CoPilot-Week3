@@ -1,0 +1,48 @@
+{
+  "policy_id": "AETNA-0236",
+  "title": "Spine MRI and CT",
+  "payer": "Aetna",
+  "service": "Lumbar spine MRI",
+  "revision": "2026-04-09",
+  "revision_date_label": "Last reviewed",
+  "source_url": "https://www.aetna.com/cpb/medical/data/200_299/0236.html",
+  "jurisdiction": "Clinical Policy Bulletin 0236",
+  "notation": "Selected policy summaries for lumbar spine imaging. Verify the applicable plan and precertification requirements separately.",
+  "outside_excerpt_scope": ["billing", "copay", "fax", "portal", "turnaround"],
+  "presets": [
+    {"id": "radiculopathy", "question": "What exam findings and treatment history are required for persistent pain with radiculopathy?"},
+    {"id": "degenerative", "question": "What conservative therapy duration applies to spondylolisthesis and degenerative spine disease?"},
+    {"id": "neurologic", "question": "Which rapidly progressing neurological findings are listed as separate indications?"},
+    {"id": "post-surgery", "question": "Does the policy list recurrent symptoms after spine surgery?"}
+  ],
+  "sections": [
+    {
+      "id": "radiculopathy",
+      "heading": "Persistent pain with radiculopathy",
+      "locator": "Policy › Medical Necessity, persistent back or neck pain",
+      "search_terms": "persistent pain radiculopathy back objective exam findings motor reflex nerve root treatment history six weeks unsuccessful conservative management duration",
+      "text": "For persistent pain with radiculopathy, the bulletin looks for objective motor or reflex changes in the affected nerve root distribution and lack of improvement after six weeks of conservative therapy."
+    },
+    {
+      "id": "degenerative",
+      "heading": "Spondylolisthesis and degenerative disease",
+      "locator": "Policy › Medical Necessity, spondylolisthesis and degenerative disease",
+      "search_terms": "spondylolisthesis degenerative spine disease conservative therapy duration four weeks",
+      "text": "The bulletin separately lists spondylolisthesis and degenerative spine disease that have not improved after four weeks of conservative treatment."
+    },
+    {
+      "id": "neurologic",
+      "heading": "Neurological indications",
+      "locator": "Policy › Medical Necessity, compression and neurological deficit",
+      "search_terms": "rapidly progressing progressive neurological deficit findings indications weakness spinal cord cauda equina compression",
+      "text": "The listed indications include a rapidly worsening neurological deficit or substantial motor weakness. Suspected spinal cord or cauda equina compression is also listed."
+    },
+    {
+      "id": "post-surgery",
+      "heading": "Symptoms returning after spine surgery",
+      "locator": "Policy › Medical Necessity, recurrent postoperative symptoms",
+      "search_terms": "recurrent symptoms recurrence returning after surgery spine postoperative post surgical",
+      "text": "Reassessment of symptoms that return after spinal surgery is one of the bulletin’s listed indications."
+    }
+  ]
+}

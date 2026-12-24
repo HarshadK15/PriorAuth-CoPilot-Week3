@@ -1,0 +1,26 @@
+# Secrets: never commit
+.env
+.env.*
+!.env.example
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+
+# Runtime output (audit logs, traces, local eval runs): may contain sensitive context
+var/
+
+# Local course recordings
+/Week * Demo.mov
+
+# Anything that is not explicitly synthetic stays off git
+data/*
+!data/synthetic/
+
+# OS / editor noise
+.DS_Store
+.vscode/
+.idea/

@@ -1,0 +1,9 @@
+{
+  "case_id": "review-ready",
+  "synthetic": true,
+  "service": "Lumbar spine MRI",
+  "notes": [
+    {"note_id": "note-1", "text": "Persistent low back pain with right L5 radicular symptoms. Exam shows an objective motor deficit in the right L5 distribution."},
+    {"note_id": "note-2", "text": "Completed 8 weeks of conservative treatment without improvement."}
+  ]
+}

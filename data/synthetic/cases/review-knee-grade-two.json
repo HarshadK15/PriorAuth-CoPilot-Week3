@@ -1,0 +1,19 @@
+{
+  "case_id": "review-knee-grade-two",
+  "synthetic": true,
+  "service": "Total knee arthroplasty",
+  "notes": [
+    {
+      "note_id": "note-1",
+      "text": "Knee osteoarthritis pain limits walking and stair climbing during daily activities. Knee exam documents reduced range of motion and crepitus."
+    },
+    {
+      "note_id": "note-2",
+      "text": "Other reasonable sources of knee pain were ruled out."
+    },
+    {
+      "note_id": "note-3",
+      "text": "Knee radiographs document Kellgren-Lawrence grade 2 osteoarthritis."
+    }
+  ]
+}

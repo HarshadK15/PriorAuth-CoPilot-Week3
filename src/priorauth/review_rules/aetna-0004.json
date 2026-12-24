@@ -1,0 +1,44 @@
+{
+  "policy_id": "AETNA-0004",
+  "review_marker": "2026-10-06",
+  "preset_id": "attended",
+  "source_section": "attended",
+  "additional_sources": [
+    {
+      "preset_id": "home-test",
+      "source_section": "home-test"
+    }
+  ],
+  "scope": "Attended adult sleep study after portable testing",
+  "criteria": [
+    {
+      "id": "SLEEP-SYMPTOMS",
+      "title": "Documented symptoms suggestive of obstructive sleep apnea",
+      "positive": "^The adult patient reports loud snoring and witnessed breathing pauses\\.$",
+      "negative": "^No symptoms suggestive of obstructive sleep apnea were recorded\\.$",
+      "gap": "Look for documented symptoms suggestive of obstructive sleep apnea.",
+      "source_section": "attended"
+    },
+    {
+      "id": "SLEEP-EVAL",
+      "title": "Comprehensive sleep evaluation with follow-up",
+      "positive": "^A comprehensive sleep evaluation was completed and follow-up was arranged\\.$",
+      "negative": "^A comprehensive sleep evaluation was completed and no follow-up was arranged\\.$",
+      "gap": "Verify that the sleep evaluation and follow-up are documented.",
+      "source_section": "attended"
+    },
+    {
+      "id": "SLEEP-PORTABLE",
+      "title": "Negative or technically inadequate portable test",
+      "positive": "^The portable sleep test was (?:negative|technically inadequate)\\.$",
+      "negative": "^The portable sleep test was positive and technically adequate\\.$",
+      "gap": "Check the portable test report for a negative result or a technical limitation.",
+      "source_section": "home-test"
+    }
+  ],
+  "cases": {
+    "review-sleep-ready": "Complete chart",
+    "review-sleep-no-follow-up": "Follow-up plan missing",
+    "review-sleep-positive-portable": "Positive portable test"
+  }
+}

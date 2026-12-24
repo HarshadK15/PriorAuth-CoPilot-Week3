@@ -1,0 +1,19 @@
+{
+  "case_id": "review-sleep-ready",
+  "synthetic": true,
+  "service": "Polysomnography (sleep study)",
+  "notes": [
+    {
+      "note_id": "note-1",
+      "text": "The adult patient reports loud snoring and witnessed breathing pauses."
+    },
+    {
+      "note_id": "note-2",
+      "text": "A comprehensive sleep evaluation was completed and follow-up was arranged."
+    },
+    {
+      "note_id": "note-3",
+      "text": "The portable sleep test was technically inadequate."
+    }
+  ]
+}

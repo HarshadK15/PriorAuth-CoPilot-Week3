@@ -1,0 +1,48 @@
+{
+  "policy_id": "AETNA-0004",
+  "title": "Obstructive Sleep Apnea in Adults",
+  "payer": "Aetna",
+  "service": "Polysomnography (sleep study)",
+  "revision": "2026-10-06",
+  "revision_date_label": "Last reviewed",
+  "source_url": "https://www.aetna.com/cpb/medical/data/1_99/0004.html",
+  "jurisdiction": "Clinical Policy Bulletin 0004",
+  "notation": "Selected summaries for adult diagnostic sleep testing. Verify the applicable plan and precertification requirements separately.",
+  "outside_excerpt_scope": ["billing", "copay", "fax", "portal", "turnaround"],
+  "presets": [
+    {"id": "attended", "question": "What evaluation and indications support an attended in-lab sleep study?"},
+    {"id": "home-test", "question": "How does the policy handle a negative or technically inadequate home sleep test?"},
+    {"id": "home-device", "question": "What measurements does the policy expect from a home sleep testing device?"},
+    {"id": "repeat-test", "question": "What reasons does the policy list for a repeat sleep study?"}
+  ],
+  "sections": [
+    {
+      "id": "attended",
+      "heading": "Attended diagnostic polysomnography",
+      "locator": "Policy › Medical Necessity › Diagnosis › Attended NPSG",
+      "search_terms": "evaluation indications attended in lab laboratory sleep facility polysomnography diagnosis symptoms obstructive apnea follow up comorbid",
+      "text": "The diagnostic in-lab pathway requires symptoms suggesting obstructive sleep apnea, a comprehensive sleep evaluation with follow-up, and a listed indication for attended testing. The bulletin lists conditions that can make portable monitoring less reliable."
+    },
+    {
+      "id": "home-test",
+      "heading": "Negative or inadequate home testing",
+      "locator": "Policy › Medical Necessity › Diagnosis › Attended NPSG, item 3",
+      "search_terms": "negative technically inadequate home sleep test portable monitoring results unsuccessful invalid",
+      "text": "A negative or technically inadequate portable test is one of the listed reasons for attended testing when the rest of the diagnostic in-lab criteria are met."
+    },
+    {
+      "id": "home-device",
+      "heading": "Home test device measurements",
+      "locator": "Policy › Medical Necessity › Diagnosis › Unattended (Home) Sleep Studies",
+      "search_terms": "measurements home sleep testing device monitor channels oxygen saturation ahi apnea hypopnea index",
+      "text": "The home-testing criteria describe certain device types and require information on the apnea–hypopnea index and oxygen saturation. Use the bulletin’s device-specific criteria to check the test type."
+    },
+    {
+      "id": "repeat-test",
+      "heading": "Reasons for repeating a sleep study",
+      "locator": "Policy › Medical Necessity › Repeat Sleep Study Indications",
+      "search_terms": "reasons repeat sleep study retest repeated followup persistent symptoms substantial weight loss change treatment response replacement equipment",
+      "text": "Examples for repeat testing include assessing positive airway pressure treatment when symptoms persist or recur after the device is checked, evaluating certain material health or weight changes, and assessing response after specified procedures or oral appliances. Equipment replacement alone is insufficient."
+    }
+  ]
+}

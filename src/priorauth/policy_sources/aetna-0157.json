@@ -1,0 +1,48 @@
+{
+  "policy_id": "AETNA-0157",
+  "title": "Obesity Surgery",
+  "payer": "Aetna",
+  "service": "Bariatric surgery",
+  "revision": "2026-07-21",
+  "revision_date_label": "Last reviewed",
+  "source_url": "https://www.aetna.com/cpb/medical/data/100_199/0157.html",
+  "jurisdiction": "Clinical Policy Bulletin 0157",
+  "notation": "Selected policy summaries for adult primary bariatric surgery. Benefit exclusions and precertification can vary by plan.",
+  "outside_excerpt_scope": ["billing", "copay", "fax", "portal", "turnaround"],
+  "presets": [
+    {"id": "bmi", "question": "What adult BMI thresholds and comorbidities does the policy consider?"},
+    {"id": "program", "question": "What session count and dates need documentation for the preparatory program?"},
+    {"id": "program-components", "question": "Which nutrition, activity, and behavior components must the program include?"},
+    {"id": "assessment", "question": "Who performs the behavioral health assessment, and what does it cover?"}
+  ],
+  "sections": [
+    {
+      "id": "bmi",
+      "heading": "Adult BMI and comorbidity documentation",
+      "locator": "Policy › Medical Necessity › Primary procedure selection, adult BMI",
+      "search_terms": "adult bmi thresholds comorbidities severe obesity weight body mass index criteria preparatory measurement hypertension diabetes apnea",
+      "text": "For adults, the bulletin uses a pre-program BMI of at least 40, or at least 35 with a listed severe comorbidity. For people of Asian ancestry the corresponding thresholds are 37.5 and 32.5. One listed comorbidity is type 2 diabetes."
+    },
+    {
+      "id": "program",
+      "heading": "Preparatory program sessions and timing",
+      "locator": "Policy › Medical Necessity › Primary procedure selection, program participation and timing",
+      "search_terms": "session count dates documentation preparatory program participation separate 12 months years timing window records",
+      "text": "The bulletin asks for evidence of program participation and adherence, including at least 12 sessions on different dates. The program may start earlier if the last session is within two years before surgery."
+    },
+    {
+      "id": "program-components",
+      "heading": "Preparatory program content",
+      "locator": "Policy › Medical Necessity › Primary procedure selection, program components",
+      "search_terms": "nutrition activity behavior components program include dietary exercise behavioral modification format group remote areas sessions address",
+      "text": "The intensive program covers nutrition, physical activity, and behavior change. It may use individual or group sessions and can be delivered in person or remotely."
+    },
+    {
+      "id": "assessment",
+      "heading": "Behavioral health assessment",
+      "locator": "Policy › Medical Necessity › Primary procedure selection, behavioral health assessment",
+      "search_terms": "behavioral health assessment cover qualified clinician psychosocial functioning substance use eating behaviors evaluation",
+      "text": "A qualified behavioral health clinician assesses psychosocial functioning, substance use disorders, and problematic eating behavior. The policy calls for referral and treatment of issues identified in the assessment."
+    }
+  ]
+}

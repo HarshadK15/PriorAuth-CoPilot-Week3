@@ -1,0 +1,102 @@
+{
+  "policy_id": "L34220",
+  "title": "Lumbar MRI",
+  "payer": "Medicare (Noridian)",
+  "service": "Lumbar spine MRI",
+  "revision": "2025-10-23",
+  "source_url": "https://www.cms.gov/medicare-coverage-database/view/lcd.aspx?lcdId=34220&ver=40",
+  "jurisdiction": "Noridian Medicare jurisdictions E and F",
+  "notation": "Selected paraphrases of this coverage policy. Confirm whether prior authorization is required with the member’s plan.",
+  "presets": [
+    {
+      "id": "order",
+      "question": "Who signs and dates the imaging order?"
+    },
+    {
+      "id": "records",
+      "question": "What clinical findings and prior treatment records should be available?"
+    },
+    {
+      "id": "therapy",
+      "question": "What does the policy require for conservative treatment?"
+    },
+    {
+      "id": "exceptions",
+      "question": "What red flags does the policy describe for earlier imaging?"
+    },
+    {
+      "id": "clinical-rationale",
+      "question": "How should the record explain what the MRI would change?"
+    },
+    {
+      "id": "prior-imaging",
+      "question": "What documentation supports a second or repeat lumbar MRI, or both MRI and CT?"
+    }
+  ],
+  "outside_excerpt_scope": [
+    "appeal",
+    "appeals",
+    "fax",
+    "copay",
+    "coinsurance",
+    "deductible",
+    "billing",
+    "portal",
+    "contrast",
+    "knee",
+    "turnaround",
+    "approval",
+    "approve"
+  ],
+  "sections": [
+    {
+      "id": "conservative-care",
+      "heading": "Conservative management without red flags",
+      "locator": "Coverage Indications, Limitations, and/or Medical Necessity",
+      "search_terms": "conservative treatment conservative therapy trial duration minimum wait weeks physical therapy persistent symptoms nonsurgical care failed",
+      "text": "For low back pain without the listed concerning history, signs or symptoms, the LCD requires no response to a reasonable trial of conservative management lasting at least four weeks."
+    },
+    {
+      "id": "red-flags",
+      "heading": "Red flags and early imaging",
+      "locator": "Coverage Indications, Limitations, and/or Medical Necessity",
+      "search_terms": "red flags urgent exception neurological deficit weakness infection cancer bladder dysfunction early first month",
+      "text": "The LCD describes exceptions to the usual first-month limits when the history and examination identify red flags. Examples include suspected tumor or infection, new bladder dysfunction, and a significant or progressive neurological deficit."
+    },
+    {
+      "id": "physician-order",
+      "heading": "Ordering clinician and signature",
+      "locator": "General Information › Documentation Requirements",
+      "search_terms": "order ordered ordering physician clinician provider signature signed dated sign date request signs dates imaging",
+      "text": "The LCD requires a properly signed and dated order from the attending or treating physician for each test."
+    },
+    {
+      "id": "supporting-records",
+      "heading": "Clinical findings and prior treatment records",
+      "locator": "General Information › Documentation Requirements",
+      "search_terms": "chart medical record records clinical findings prior treatment legible history documentation MRI report rationale abnormality abnormalities sufficient",
+      "text": "The MRI report or clinical record must document the findings and relevant prior treatment that support the exam. These records must be available to the contractor upon request. An abnormal MRI alone does not establish the need for the exam."
+    },
+    {
+      "id": "management-impact",
+      "heading": "Effect on diagnosis or treatment",
+      "locator": "General Information › Documentation Requirements",
+      "search_terms": "management decision treatment plan change diagnosis change referring physician affect impact outcomes",
+      "text": "The referring physician's record must support a potential change in diagnosis or treatment based on the MRI findings."
+    },
+    {
+      "id": "repeat-imaging",
+      "heading": "Repeat lumbar MRI",
+      "locator": "General Information › Utilization Guidelines",
+      "search_terms": "repeat second another followup follow-up multiple scans comparative results definitive decision prior imaging",
+      "text": "The LCD says one lumbar MRI is normally sufficient. A second can be allowed if documentation shows that comparing the results is needed to make a more definitive treatment decision."
+    },
+    {
+      "id": "additional-imaging",
+      "heading": "Lumbar MRI and CT",
+      "locator": "Coverage Indications, Limitations, and/or Medical Necessity",
+      "search_terms": "ct computed tomography duplicate duplication complementary inconclusive prior imaging both studies",
+      "text": "When both lumbar MRI and CT are performed, the documentation should support why both are necessary. The LCD gives inconclusive results from the first study as an example of why the other may help."
+    }
+  ]
+}
